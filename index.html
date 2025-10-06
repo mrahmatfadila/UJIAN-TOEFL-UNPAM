@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEFL Practice Test</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-graduation-cap"></i> TOEFL Practice Test</h1>
+            <p>Test Your English Proficiency</p>
+        </div>
+
+        <div class="content">
+            <!-- Main Menu -->
+            <div id="mainMenu" class="main-menu">
+                <div class="menu-buttons">
+                    <button class="menu-btn" onclick="app.startListening()">
+                    <i class="fas fa-headphones"></i>
+                    LISTENING
+                </button>
+                <button class="menu-btn" onclick="app.startStructure()">
+                    <i class="fas fa-book"></i>
+                    STRUCTURE
+                </button>
+                <button class="menu-btn" onclick="app.startReading()">
+                    <i class="fas fa-book-open"></i>
+                    READING
+                </button>
+                </div>
+            </div>
+
+            <!-- Section Pages -->
+            <div id="listeningPage" class="section-page"></div>
+            <div id="structurePage" class="section-page"></div>
+            <div id="readingPage" class="section-page"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
